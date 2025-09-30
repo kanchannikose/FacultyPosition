@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [RegressionSuite]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="5" name="RegressionTest(failed)" verbose="0">
+    <classes>
+      <class name="pages.RegressionTests.PersonalDetailsDobPage">
+        <methods>
+          <include name="tearDown"/>
+          <include name="submitFormAndValidate"/>
+          <include name="setUp"/>
+          <include name="fillDob"/>
+        </methods>
+      </class> <!-- pages.RegressionTests.PersonalDetailsDobPage -->
+      <class name="pages.RegressionTests.EduQualiYearPage">
+        <methods>
+          <include name="tearDown"/>
+          <include name="yearOfJoiningCompletion"/>
+          <include name="setUp"/>
+          <include name="perDetails"/>
+          <include name="formSubmitValidate"/>
+        </methods>
+      </class> <!-- pages.RegressionTests.EduQualiYearPage -->
+      <class name="pages.RegressionTests.PersonalDetailPassportPage">
+        <methods>
+          <include name="testPassportUpload"/>
+          <include name="tearDown"/>
+          <include name="submitFormAndValidate"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- pages.RegressionTests.PersonalDetailPassportPage -->
+      <class name="pages.RegressionTests.LoginPage">
+        <methods>
+          <include name="setUp"/>
+          <include name="personalDetailsTest" invocation-numbers="0"/>
+        </methods>
+      </class> <!-- pages.RegressionTests.LoginPage -->
+      <class name="pages.RegressionTests.PersonalDetailMobilePage">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+          <include name="testMobileNumberValidation"/>
+          <include name="submitFormAndValidate"/>
+        </methods>
+      </class> <!-- pages.RegressionTests.PersonalDetailMobilePage -->
+    </classes>
+  </test> <!-- RegressionTest(failed) -->
+</suite> <!-- Failed suite [RegressionSuite] -->

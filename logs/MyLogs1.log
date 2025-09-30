@@ -1,0 +1,8 @@
+[INFO ] 2025-09-19 12:01:12.845 [main] Log4jDemo - This is information message
+[ERROR] 2025-09-19 12:01:12.846 [main] Log4jDemo - This is an error message
+[WARN ] 2025-09-19 12:01:12.846 [main] Log4jDemo - This is a warn message
+[FATAL] 2025-09-19 12:01:12.847 [main] Log4jDemo - This is a fatal message
+[INFO ] 2025-09-19 12:04:30.853 [main] Log4jDemo - This is information message
+[ERROR] 2025-09-19 12:04:30.854 [main] Log4jDemo - This is an error message
+[WARN ] 2025-09-19 12:04:30.854 [main] Log4jDemo - This is a warn message
+[FATAL] 2025-09-19 12:04:30.854 [main] Log4jDemo - This is a fatal message

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="RegressionSuite">
+  <test thread-count="5" name="RegressionTest">
+    <classes>
+    <!--   <class name="facultyTest.PersonalDetailsAssistantProfGradeTest"/>
+       <class name="facultyTest.EducationalQualificationTest"/>
+       <class name="facultyTest.EmploymentDetailsTest"/>  
+       <class name="facultyTest.SummaryOfPublicationTest"/>
+       <class name="facultyTest.ResearchSupervisionTest"/>
+       <class name="facultyTest.SponcerdConsultancyProjectTest"/>
+       <class name="facultyTest.AwardsandRecognition"/>
+       <class name="facultyTest.ContributionandFuturePlansTest"/>
+       <class name="facultyTest.MembershipofProfessionalSocietiesTrainingTest"/>
+       <class name="facultyTest.RefereesAndUploadTest"/>--> 
+       
+       <class name="facultyTest.FinalDeclarationTest"/>
+      
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- RegressionSuite -->
+
+

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [RegressionSuite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="RegressionTest(failed)">
+    <classes>
+      <class name="pages.RegressionTests.RefereesUploadPage">
+        <methods>
+          <include name="submitFormWithValidData"/>
+          <include name="setUp"/>
+          <include name="uploadDocuments" invocation-numbers="0 1 2 3"/>
+          <include name="navigateToUploadPage"/>
+        </methods>
+      </class> <!-- pages.RegressionTests.RefereesUploadPage -->
+    </classes>
+  </test> <!-- RegressionTest(failed) -->
+</suite> <!-- Failed suite [RegressionSuite] -->
